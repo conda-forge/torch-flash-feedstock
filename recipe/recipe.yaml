@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   python_min: "3.11"
-  version: "0.3.0"
+  version: "0.3.1"
 
 package:
   name: torch-flash
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/t/torch-flash/torch_flash-${{ version }}.tar.gz
-  sha256: 86dd78f9dc3b172463820376421a260d960f67b7886c47959f1a947b3d49fe1c
+  sha256: f5aa1200fea7654493283aa9a17492b44a8c728683a6d403b90bc95e7e76c692
 
 build:
   number: 0
